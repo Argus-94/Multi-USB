@@ -1,0 +1,19 @@
+GNU Unifont PFF2 subsets used by the dark-gold GRUB theme
+
+The source project includes generated PFF2 font subsets for the Ventoy/GRUB boot menu. The upstream copyright and GPL-2-or-later notice is preserved in UNIFONT.txt; the complete GPL version 2 text is included in UNIFONT-GPL-2.txt.
+
+Source font: GNU Unifont `unifont.otf`, Debian `fonts-unifont` package version 1:15.1.01-1build1.
+Upstream source: https://unifoundry.com/unifont/
+Source font SHA-256: 2498b80f9664fef91e6988d7e082146a2082a7e7bb4a2deb2fbf9a365aa2970c
+Generator: `grub-mkfont` (GRUB) 2.12-1ubuntu7.3.
+
+The committed PFF2 assets were generated for GRUB theme sizes 16 px and 24 px from the source font. Their subset covers the UI's ASCII, Cyrillic, Latin Extended, Mongolian, Katakana, arrow and punctuation glyphs, plus the exact CJK glyphs in the developer label. The non-ASCII code points in `Developer 彡ҜÃƦÃT彡ᡕᠵデ气亠` are U+5F61, U+049C, U+00C3, U+01A6, U+1855, U+1835, U+30C7, U+6C14 and U+4EA0; ASCII `T` is U+0054. Source-font cmap coverage for every character in the exact label was verified.
+
+The developer line uses `karat-unicode-24.pf2`, named `Karat Unicode 24 Regular 24` in GRUB. The app embeds and copies this file to `/ventoy/theme/dark-gold/`, and `ventoy.json` loads it with the other PFF2 fonts.
+
+Generated and QEMU-tested outputs:
+- `android/core/assets/multiboot/theme/dark-gold/unifont-16.pf2` — 10,105 bytes; SHA-256 `16b1b0f9eb4c1c343d34f71bbcf2183fce67b81bf02fa22d9798702d61481511`.
+- `android/core/assets/multiboot/theme/dark-gold/unifont-24.pf2` — 14,282 bytes; SHA-256 `4a61adff2b3fd24526eca8e7affb7d4f13dffe81b02d5fb4c6214b9b4422f4ce`.
+- `android/core/assets/multiboot/theme/dark-gold/karat-unicode-24.pf2` — 4,589 bytes; SHA-256 `846145d92f13e7f90de5f82993b2f9f006d768e15887ed27d7ee4bc81ae6caeb`.
+
+These generated files are shipped in the source project and copied to `/ventoy/theme/dark-gold/` on the multiboot data partition. Building the Android app does not require the host Unifont package because the PFF2 files are already bundled.

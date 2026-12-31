@@ -1,0 +1,99 @@
+desktop-color: "#090909"
+desktop-image: "background.png"
+title-text: ""
+
++ label {
+  text = "Multi-USB"
+  font = "Unifont Regular 16"
+  color = "#F0D28A"
+  align = "center"
+  left = 12%
+  top = 7%
+  width = 76%
+  height = 24
+}
+
++ label {
+  text = "Выберите образ"
+  font = "Unifont Regular 24"
+  color = "#F4F0E7"
+  align = "center"
+  left = 12%
+  top = 12%
+  width = 76%
+  height = 34
+}
+
++ label {
+  text = "Выберите систему для запуска или установки"
+  font = "Unifont Regular 16"
+  color = "#A29B8C"
+  align = "center"
+  left = 12%
+  top = 18%
+  width = 76%
+  height = 24
+}
+
++ label {
+  text = "Доступные образы"
+  font = "Unifont Regular 16"
+  color = "#D8B45A"
+  align = "left"
+  left = 16%
+  top = 25%
+  width = 68%
+  height = 24
+}
+
++ boot_menu {
+  left = 13%
+  top = 30%
+  width = 74%
+  height = 38%
+  item_font = "Unifont Regular 18"
+  item_color = "#E8E2D4"
+  selected_item_color = "#F0D28A"
+  item_height = 54
+  item_padding = 10
+  item_spacing = 8
+  item_icon_space = 14
+  icon_width = 28
+  icon_height = 28
+  item_pixmap_style = "item_*.png"
+  selected_item_pixmap_style = "selected_*.png"
+  scrollbar = false
+}
+
++ label {
+  text = "↑ / ↓ — выбрать    Enter — запустить    Esc — назад"
+  font = "Unifont Regular 16"
+  color = "#B7A16D"
+  align = "center"
+  left = 8%
+  top = 73%
+  width = 84%
+  height = 24
+}
+
++ label {
+  text = "Made in Ukraine"
+  font = "Unifont Regular 16"
+  color = "#F0D28A"
+  align = "center"
+  left = 8%
+  top = 81%
+  width = 84%
+  height = 24
+}
+
++ label {
+  text = "Developer 彡ҜÃƦÃT彡ᡕᠵデ气亠"
+  font = "Karat Unicode 24 Regular 24"
+  color = "#D8C691"
+  align = "center"
+  left = 4%
+  top = 87%
+  width = 92%
+  height = 28
+}

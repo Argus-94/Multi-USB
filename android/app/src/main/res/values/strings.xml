@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UI text is translated by the Rust core from shared po/ files; static branding stays exact in every locale. -->
+<resources>
+    <string name="app_name">Multi-USB</string>
+    <string name="brand_origin" translatable="false">Made in Ukraine</string>
+    <string name="brand_developer" translatable="false">Developer 彡ҜÃƦÃT彡ᡕᠵデ气亠</string>
+</resources>

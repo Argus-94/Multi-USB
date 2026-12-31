@@ -1,0 +1,20 @@
+{
+  "control": {
+    "VTOY_MENU_LANGUAGE": "ru_RU"
+  },
+  "theme": {
+    "file": "/ventoy/theme/dark-gold/theme.txt",
+    "gfxmode": "1024x768",
+    "display_mode": "GUI",
+    "ventoy_left": "5%",
+    "ventoy_top": "97%",
+    "ventoy_color": "#080A0D",
+    "fonts": [
+      "/ventoy/theme/dark-gold/unifont-14.pf2",
+      "/ventoy/theme/dark-gold/unifont-16.pf2",
+      "/ventoy/theme/dark-gold/unifont-18.pf2",
+      "/ventoy/theme/dark-gold/unifont-24.pf2",
+      "/ventoy/theme/dark-gold/karat-unicode-24.pf2"
+    ]
+  }
+}
